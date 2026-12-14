@@ -2,7 +2,7 @@
 
 A responsive website about repeated violent robberies: possible actions, data sources, and ways to measure progress.
 
-**Live website:** PASTE-YOUR-VERCEL-LINK-HERE
+**Live website:** [PASTE-YOUR-VERCEL-LINK-HERE](https://fast-agate-tc8qrb9-px9n5cgfm-bscs26086.vercel.app)
 
 ## Features
 - Dashboard with a city filter and data tables
