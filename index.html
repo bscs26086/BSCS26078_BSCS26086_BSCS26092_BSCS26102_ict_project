@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SafeStreets | University ICT Project</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><a href="#top">SafeStreets</a><a href="#actions">Actions</a><a href="#plan">Plan</a><a href="#data">Data</a><a href="#dash">Dashboard</a><a href="#cases">Cases</a><a href="#demo">Demo data</a><a href="admin.html">Admin demo</a><button type="button" id="theme" aria-pressed="false">Dark mode</button></nav>
+<header id="top">
+<h1>Repeated violent robberies can be reduced</h1>
+<p>Robberies that happen again and again put lives at risk and make communities feel unsafe. We look at how to prevent them, support victims, respond faster and measure real progress.</p>
+<a href="#dash">Explore the dashboard</a>
+</header>
+<main>
+<section id="actions"><h2>What can be done</h2><div class="grid">
+<div class="item"><h3>Victim support</h3>Help with medical care, reporting and recovery.</div>
+<div class="item"><h3>Safer lighting</h3>Improve dark streets people use at night.</div>
+<div class="item"><h3>Proper security</h3>Add trained guards where risk is high.</div>
+<div class="item"><h3>Cameras</h3>Use CCTV with controlled access to footage.</div>
+<div class="item"><h3>Safety alarms</h3>Make it quick to call for help.</div>
+<div class="item"><h3>Instant action</h3>Send the right team as soon as a report arrives.</div>
+</div></section>
+<section id="plan"><h2>How can we reduce crime?</h2><div class="grid">
+<div class="item"><h3>Prevent</h3>Stop crime before it occurs.</div>
+<div class="item"><h3>Respond</h3>Reach serious incidents quickly.</div>
+<div class="item"><h3>Address causes</h3>Work on the underlying reasons.</div>
+<div class="item"><h3>Find patterns</h3>Look for repeated places and times.</div>
+</div>
+<h2 style="margin-top:36px">How do we know crime is decreasing?</h2><div class="grid">
+<div class="item"><h3>Response times</h3>Is emergency help arriving sooner?</div>
+<div class="item"><h3>Reporting and completeness</h3>Fewer reports may not mean less crime.</div>
+<div class="item"><h3>Number and severity</h3>Are violent incidents fewer and less harmful?</div>
+</div></section>
+<section id="data"><h2>Where the data comes from</h2><div class="grid">
+<div class="item"><h3>Police records</h3>FIRs, emergency calls and mobile reporting.</div>
+<div class="item"><h3>Non-police sources</h3>Hospitals, Rescue 1122, mobile operators and PTA.</div>
+<div class="item"><h3>Context data</h3>CCTV, bus stops and ATMs.</div>
+</div><p class="note">Personal details should be removed and access limited.</p></section>
+<section id="dash"><h2>Newspaper-reported figures (Dawn)</h2>
+<p>Select a card to see its source and warning. These are newspaper totals, not verified police data.</p>
+<div class="cards" id="cards"></div>
+<div id="out" class="box" aria-live="polite">Select a card above.</div>
+<h3 style="margin-top:26px">All article statistics</h3>
+<div style="overflow-x:auto"><table id="stats"></table></div>
+<p class="note">Everything on this page is read from data/database.json, which is built from our Excel database. Demo records are excluded from these figures.</p></section>
+<section id="cases"><h2>Individually described cases</h2>
+<div style="overflow-x:auto"><table id="caseTbl"></table></div>
+<p class="note">Source-reported and not independently verified. One incident date is inferred and the other is not stated.</p></section>
+<section id="demo"><h2><span class="badge">DEMO</span> Fictional demo data</h2>
+<p>Invented records used only to test the interface. They are never combined with the newspaper figures.</p>
+<label>Category<select id="cat"></select></label>
+<div class="chart" id="chart"></div>
+<div style="overflow-x:auto"><table id="demoTbl"></table></div></section>
+</main>
+<footer><p>Emergency: <a href="tel:15">Police 15</a> or <a href="tel:1122">Rescue 1122</a></p><p>University ICT project: BSCS-26078, BSCS-26086, BSCS-26092, BSCS-26102</p></footer>
+<script src="script.js"></script>
+</body>
+</html>

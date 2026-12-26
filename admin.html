@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SafeStreets Admin Demo</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><a href="index.html">SafeStreets</a><a href="index.html#dash">Dashboard</a><button type="button" id="logout" hidden>Log out</button></nav>
+<header><h1>Admin page (demo)</h1><p>Admin, police and lawman accounts see the simulated database in different ways using our Excel-based database.</p></header>
+<main>
+<section id="login"><h2>Log in</h2>
+<form id="lf"><label>Username <input id="u" autocomplete="off"></label><label>Password <input id="p" type="password"></label><button class="send">Log in</button></form>
+<p id="msg" aria-live="polite"></p>
+<p class="note">Demo accounts: admin / admin123, police1 / police123, lawman1 / law123. This login runs in the browser only and is not secure. A real system needs a server and database.</p></section>
+<section id="panel" hidden>
+<h2 id="who"></h2>
+<div class="cards" id="sum"></div>
+<h2 style="margin-top:30px" id="ttl"></h2>
+<div style="overflow-x:auto"><table id="tbl"></table></div>
+<div id="adm" hidden>
+<h2 style="margin-top:30px">Add a record</h2>
+<form id="af"><label>Area<input id="aa" required></label><label>Category<select id="ac"></select></label><label>Type<select id="at"><option value="Yes">Demo (fictional)</option><option value="No">Real (needs a source)</option></select></label><label>Summary<input id="as" required></label><button class="send">Add record</button></form>
+<h2>Staff accounts</h2><div style="overflow-x:auto"><table id="otbl"></table></div></div>
+<p class="note">Changes are kept in this browser tab only and reset on refresh. A real system would save them on a server.</p>
+</section>
+</main>
+<script src="admin.js"></script>
+</body>
+</html>
