@@ -2,7 +2,7 @@
 
 A responsive website about repeated violent robberies in Lahore. Every figure on the website and admin page is read from a database file, not typed into the code.
 
-**Live website:** PASTE-YOUR-VERCEL-LINK-HERE
+**Live website:** [SafeStreets](https://safestreets-bscs26086.vercel.app/)
 
 ## How the data works
 - `data/SafeStreets_Admin_Database.xlsx` is the master database (records, sources, article statistics, KPIs, allowed values).
