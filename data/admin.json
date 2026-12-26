@@ -1,0 +1,58 @@
+{
+ "notes": {
+  "SS-NEWS-001": "Publication date 2024-05-02. Incident date inferred as the preceding Wednesday; confirm before treating as exact.",
+  "SS-NEWS-002": "Do not infer an exact incident date from the publication date. Article also reports city-wide aggregate figures separately.",
+  "SS-DEMO-001": "Invented row. Never combine with or label as real-world crime data.",
+  "SS-DEMO-002": "Invented row. Never combine with or label as real-world crime data.",
+  "SS-DEMO-003": "Invented row. Never combine with or label as real-world crime data.",
+  "SS-DEMO-004": "Invented row. Never combine with or label as real-world crime data.",
+  "SS-DEMO-005": "Invented row. Never combine with or label as real-world crime data.",
+  "SS-DEMO-006": "Invented row. Never combine with or label as real-world crime data.",
+  "SS-DEMO-007": "Invented row. Never combine with or label as real-world crime data.",
+  "SS-DEMO-008": "Invented row. Never combine with or label as real-world crime data.",
+  "SS-DEMO-009": "Invented row. Never combine with or label as real-world crime data.",
+  "SS-DEMO-010": "Invented row. Never combine with or label as real-world crime data.",
+  "SS-DEMO-011": "Invented row. Never combine with or label as real-world crime data.",
+  "SS-DEMO-012": "Invented row. Never combine with or label as real-world crime data."
+ },
+ "lists": {
+  "record_status": [
+   "New / Pending review",
+   "Source-reported; not independently verified",
+   "Verified by admin",
+   "Rejected / duplicate"
+  ],
+  "is_synthetic": [
+   "Yes",
+   "No"
+  ],
+  "incident_category": [
+   "House robbery",
+   "Street snatching",
+   "Mobile/cash snatching",
+   "Vehicle theft"
+  ],
+  "source_type": [
+   "Newspaper",
+   "Admin entry",
+   "Synthetic demonstration"
+  ]
+ },
+ "users": [
+  {
+   "username": "admin",
+   "role": "Admin",
+   "hash": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9"
+  },
+  {
+   "username": "police1",
+   "role": "Police",
+   "hash": "d02d3f0959eb1296ac002f10d9183bb8ec9ece3bc02309b7557dfe4758e2feed"
+  },
+  {
+   "username": "lawman1",
+   "role": "Lawman",
+   "hash": "99d41ec38f7ea9af66b27172b3ed74e62a89caa347cce841ecad7298e3887a22"
+  }
+ ]
+}
