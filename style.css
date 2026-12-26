@@ -26,7 +26,6 @@ th,td{text-align:left;padding:10px;border-bottom:1px solid #cfe2de}
 .chart{display:flex;align-items:flex-end;gap:10px;height:260px}
 .chart div{flex:1;text-align:center;font-size:13px}
 .chart i{display:block;margin:auto;max-width:70px;background:var(--teal);border-radius:8px 8px 0 0;transition:height .4s}
-.chart div:last-child i{background:var(--sun)}
 .toggle{display:flex;gap:10px;margin-bottom:18px}
 .note{font-size:13px;margin-top:16px}
 footer{background:var(--ink);color:#fff;text-align:center;padding:32px 20px}
@@ -50,3 +49,7 @@ nav button{background:var(--sun);border:0;border-radius:20px;padding:2px 14px}
 #out{margin-top:16px;background:#fff;color:#10273a;padding:18px;border-radius:10px;border-left:4px solid var(--sun)}
 .chart{height:240px;margin:20px 0}
 small{opacity:.75}
+.cards button{display:flex;flex-direction:column;justify-content:flex-start}
+a{color:var(--teal)}
+#out a{color:var(--teal)}
+body.dark td a{color:#6fd0c9}
